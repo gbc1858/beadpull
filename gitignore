@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Experimental data and results
+data/
+results/
+output/
+*.csv
+
+# Allow example measurement data
+!examples/*.csv
+
+# Temporary and log files
+*.tmp
+*.log
+
+# Local configuration
+.env
